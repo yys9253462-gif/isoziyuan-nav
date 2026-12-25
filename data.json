@@ -28,7 +28,7 @@
         "id": "agent2api-001",
         "name": "Agent2API 模型网关",
         "desc": "连接多种 AI 服务的兼容 API 网关，提供模型列表与统一调用入口。",
-        "url": "https://agent.isoziyuan.com/",
+        "url": "https://agent.teyir.com/",
         "tags": ["API 网关", "多平台", "开发者"],
         "badge": "网关",
         "color": "#0f766e",
